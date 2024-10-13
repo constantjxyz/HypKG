@@ -1,3 +1,3 @@
 # HypKG
 
-This is the code repo to paper "HypKG: Hypergraph-based Knowledge Graph Contextualization for Precision Healthcare".
+This is the code repo for the paper "HypKG: Hypergraph-based Knowledge Graph Contextualization for Precision Healthcare".
