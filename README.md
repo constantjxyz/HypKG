@@ -75,21 +75,17 @@ We use a large-scale public knowledge graph, iBKH (from https://github.com/wcm-w
 3. **Run Training**:
    - Run `Contextualization/src/train.py` to initiate model training.
    - Customize parameters for layers, model architecture, and dataset paths within `Contextualization/src/models.py`.
-
-4. **Additional Model Runs**:
    - Use scripts in `Contextualization/src/scripts/` (e.g., `mimic_run.sh`) for additional model runs, adapted to specific contexts such as MIMIC data.
 
 ### Baseline Model Training
 
-1. **Convert Datasets**:
-   - Use `Baselines/src/convert_datasets_to_pygDataset.py` to convert raw datasets to the appropriate format for baseline model training.
+1. **Organize data in specific form**:
+   - Input data for the contextualization model should be organized in specific formats. Please refer to the `Baselines/data/raw_data` folder as a reference. Note that the raw data in this folder is demonstration data intended to illustrate the required format and is not suitable for training purposes.
 
-2. **Preprocess Data**:
-   - Run `Baselines/src/preprocessing.py` for further dataset preparation and normalization.
-
-3. **Train Baseline Models**:
+2. **Train Baseline Models**:
    - Execute `Baselines/src/train.py` to train baseline models.
    - Configure model settings and dataset paths as needed within the scripts to fit your specific dataset and model requirements.
+   - Use scripts in `Baselines/src/scripts/` (e.g., `mimic.sh`) for additional model runs, adapted to specific contexts such as MIMIC data.
 
 Each component in the usage pipeline can be adapted to specific datasets or knowledge graphs by editing configuration settings within each folder.
 
