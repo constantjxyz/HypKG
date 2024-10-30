@@ -6,7 +6,7 @@ This is the code repo for the paper "HypKG: Hypergraph-based Knowledge Graph Con
 Knowledge Graphs (KGs) that store general factual information often lack the ability to account for important contextual details, such as the status of specific patients, which are crucial in precision healthcare. In this paper, we propose HypKG, a framework that integrates patient information, such as data from Electronic Health Records (EHRs), into KGs to generate contextualized knowledge representations for precision healthcare.
 
 <p align="center">
-  <img src="Docs/figure1.png" width="600">
+  <img src="Docs/figure1.png" width="500">
 </p>
 <p align="center"><em>A toy example of KG contexualization. Left: traditional KG. Right: our proposed contexualized KG.</em></p>
 
@@ -14,7 +14,7 @@ Knowledge Graphs (KGs) that store general factual information often lack the abi
 HypKG is a framework designed to contextualize KG representation with patient-specific context for precision healthcare, and the pipeline is described in Figure 2. First, HypKG connects KG entities with relevant context information from EHR by linking medical entities between them. Then, HypKG jointly represents KG knowledge and contextual information from EHR in a hypergraph structure, capturing key relationships between patients, features, and other patients. Finally, the node and hyperedge embeddings in the hypergraph structure are learned and optimized for downstream precision healthcare tasks.
 
 <p align="center">
-  <img src="Docs/figure2.png" width="600">
+  <img src="Docs/figure2.png" width="800">
 </p>
 <p align="center"><em>Overview of our proposed HypKG framework.</em></p>
 
