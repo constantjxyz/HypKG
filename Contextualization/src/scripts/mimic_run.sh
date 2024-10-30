@@ -3,7 +3,6 @@
 #SBATCH --output=mimic_run
 #SBATCH --gres=gpu:1
 
-source /local/scratch3/yxie289/anaconda3/etc/profile.d/conda.sh
 conda activate base
 
 cd ..

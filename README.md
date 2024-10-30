@@ -94,3 +94,8 @@ Each component in the usage pipeline can be adapted to specific datasets or know
 
 - Python 3.11.5
 - Required libraries listed in `requirements.txt`.
+
+
+## Acknowledgements
+
+We would like to thank the authors from AllSet (https://github.com/jianhao2016/AllSet), PromptLink (https://github.com/constantjxyz/PromptLink), iBKH (https://github.com/wcm-wanglab/iBKH), and Hypergraph (https://github.com/ritaranx/CACHE?tab=readme-ov-file) for their open-source efforts.
