@@ -98,4 +98,4 @@ Each component in the usage pipeline can be adapted to specific datasets or know
 
 ## Acknowledgements
 
-We would like to thank the authors from AllSet (https://github.com/jianhao2016/AllSet), PromptLink (https://github.com/constantjxyz/PromptLink), Pykeen (https://github.com/pykeen/pykeen), iBKH (https://github.com/wcm-wanglab/iBKH), Hypergraph (https://github.com/ritaranx/CACHE), and SAPBERT (https://github.com/cambridgeltl/sapbert) for their open-source efforts.
+We would like to thank the authors from AllSet (https://github.com/jianhao2016/AllSet), PromptLink (https://github.com/constantjxyz/PromptLink), Pykeen (https://github.com/pykeen/pykeen), iBKH (https://github.com/wcm-wanglab/iBKH) and SAPBERT (https://github.com/cambridgeltl/sapbert) for their open-source efforts.
