@@ -5,7 +5,7 @@ import pandas as pd
 
 # Load triples from a file and ensure inverse triples are created
 tf = TriplesFactory.from_path(
-    r"/local/scratch/xhan68/KGENewMethod/Data/finalData/filtered_final.tsv",
+    r"/KGENewMethod/Data/finalData/filtered_final.tsv",
     create_inverse_triples=True  # Ensure inverse triples are created
 )
 
