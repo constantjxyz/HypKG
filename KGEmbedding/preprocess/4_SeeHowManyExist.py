@@ -1,8 +1,8 @@
 import pandas as pd
 
 # Load the relevant triplets and allink files
-input = pd.read_csv(r"/local/scratch/xhan68/KGENewMethod/Data/ReducedData/filtered_final2.csv")
-allink = pd.read_csv(r"/local/scratch/xhan68/KGENewMethod/Data/combineData/ibkh.csv")  # Assuming it's a tab-separated file
+input = pd.read_csv(r"KGENewMethod/Data/ReducedData/filtered_final2.csv")
+allink = pd.read_csv(r"KGENewMethod/Data/combineData/ibkh.csv")  # Assuming it's a tab-separated file
 
 # Get the list of ibkh_name from the allink file
 ibkh_names = set(allink['ibkh_name'])

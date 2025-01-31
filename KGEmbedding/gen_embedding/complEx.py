@@ -10,7 +10,7 @@ else:
     print("CUDA is not available. Using CPU.")
 
 tf = TriplesFactory.from_path(
-    r"/local/scratch/xhan68/KGENewMethod/Data/finalData/filtered_final.tsv")
+    r"KGENewMethod/Data/finalData/filtered_final.tsv")
 
 training, testing = tf.split()
 

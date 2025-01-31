@@ -2,9 +2,9 @@ import pandas as pd
 from tqdm import tqdm
 
 # File paths
-triplets_file_path = r'/local/scratch/xhan68/KGENewMethod/Data/combineData/combined_triplets.csv'
-ibkh_file_path = r'/local/scratch/xhan68/KGENewMethod/Data/combineData/ibkh.csv'
-output_file_path = r'/local/scratch/xhan68/KGENewMethod/Data/RelaventData/relevant_triplets.csv'
+triplets_file_path = r'KGENewMethod/Data/combineData/combined_triplets.csv'
+ibkh_file_path = r'KGENewMethod/Data/combineData/ibkh.csv'
+output_file_path = r'KGENewMethod/Data/RelaventData/relevant_triplets.csv'
 
 # Load the CSV files
 print("Loading data...")

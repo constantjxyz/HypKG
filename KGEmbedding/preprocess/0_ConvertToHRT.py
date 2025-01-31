@@ -34,14 +34,14 @@ def convert_csv_to_triplet_format(folder_path):
             
             # Create the output filename (only one file per input CSV)
             output_filename = f'triplets_{filename.split(".")[0]}.csv'
-            output_path = os.path.join(r'/local/scratch/xhan68/KGENewMethod/Data/tripletData', output_filename)
+            output_path = os.path.join(r'KGENewMethod/Data/tripletData', output_filename)
             
             # Save the final triplet DataFrame to CSV
             all_triplets.to_csv(output_path, index=False)
             print(f'Saved triplet file: {output_path}')
 
 # Specify the folder path where your CSV files are located
-folder_path = '/local/scratch/xhan68/KGEALL/PrepRelation/All_Link/ProcessTotal'
+folder_path = 'KGEALL/PrepRelation/All_Link/ProcessTotal'
 
 # Call the function to convert and save triplets
 convert_csv_to_triplet_format(folder_path)

@@ -21,9 +21,9 @@ def combine_triplet_files(input_folder, combined_output_path):
     print(f'Combined file saved as: {combined_output_path}')
 
 # Specify the folder where the individual triplet CSV files are stored
-input_folder = r'/local/scratch/xhan68/KGENewMethod/Data/tripletData'
+input_folder = r'KGENewMethod/Data/tripletData'
 # Specify the path for the combined CSV output file
-combined_output_path = r'/local/scratch/xhan68/KGENewMethod/Data/combineData/combined_triplets.csv'
+combined_output_path = r'KGENewMethod/Data/combineData/combined_triplets.csv'
 
 # Call the function to combine all triplet CSV files into one
 combine_triplet_files(input_folder, combined_output_path)

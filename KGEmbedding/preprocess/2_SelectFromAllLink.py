@@ -2,9 +2,9 @@ import pandas as pd
 import os
 
 # Define input and output directories
-input_directory = r'/local/scratch/xhan68/KGEALL/PrepRelation/All_Link/ProcessTotal'
-inputAll = r'/local/scratch/xhan68/KGENewMethod/mimic_ibkh_linkv2.csv'
-output_directory = r'/local/scratch/xhan68/KGENewMethod/Data/combineData'
+input_directory = r'KGEALL/PrepRelation/All_Link/ProcessTotal'
+inputAll = r'KGENewMethod/mimic_ibkh_linkv2.csv'
+output_directory = r'KGENewMethod/Data/combineData'
 
 print("Running")
 

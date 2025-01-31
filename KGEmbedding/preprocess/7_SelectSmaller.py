@@ -2,7 +2,7 @@ import pandas as pd
 import os
 
 # Load the CSV file
-df = pd.read_csv(r'/local/scratch/xhan68/KGENewMethod/Data/ReducedData/filtered_final3.csv')
+df = pd.read_csv(r'KGENewMethod/Data/ReducedData/filtered_final3.csv')
 
 # Count the occurrences of each entity in both Head and Tail columns
 entity_count = pd.concat([df['Head'], df['Tail']]).value_counts()
@@ -39,7 +39,7 @@ def limit_entity_appearances(df, max_limit=20, soft_limit=50):
 filtered_df = limit_entity_appearances(df)
 
 # Define output directory and file name
-output_directory = '/local/scratch/xhan68/KGENewMethod/Data/ReducedData'
+output_directory = 'KGENewMethod/Data/ReducedData'
 output_file = os.path.join(output_directory, 'filtered_final4.csv')
 
 # Ensure the directory exists

@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load the TSV file
-file_path = r'/local/scratch/xhan68/KGENewMethod/Data/finalData/final.tsv'
+file_path = r'KGENewMethod/Data/finalData/final.tsv'
 
 # Read the TSV file
 data = pd.read_csv(file_path, sep='\t')

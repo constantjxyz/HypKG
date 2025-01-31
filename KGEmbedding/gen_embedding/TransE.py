@@ -4,7 +4,7 @@ from pykeen.datasets.nations import NATIONS_TRAIN_PATH
 import pandas as pd
 
 tf = TriplesFactory.from_path(
-    r"/local/scratch/xhan68/KGENewMethod/Data/finalData/filtered_final4.tsv")
+    r"KGENewMethod/Data/finalData/filtered_final4.tsv")
 training, testing = tf.split()
 
 result = pipeline(
